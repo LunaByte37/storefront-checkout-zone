@@ -1,0 +1,5 @@
+[project]
+name = "storefront-checkout-zone"
+version = "0.1.0"
+description = "Tenant checkout DNS onboarding through the Infrai DNS API"
+requires-python = ">=3.11"
